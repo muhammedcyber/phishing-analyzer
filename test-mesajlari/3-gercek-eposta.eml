@@ -1,0 +1,10 @@
+From: "GitHub" <noreply@github.com>
+To: kullanici@example.com
+Subject: Your weekly digest
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=github.com; dkim=pass; dmarc=pass
+Content-Type: text/plain; charset="utf-8"
+
+Hi,
+
+Here is what happened in your repositories this week.
+View it on GitHub: https://github.com/notifications

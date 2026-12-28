@@ -1,0 +1,19 @@
+From: "Turkcell Fatura" <fatura@turkcell-odeme.top>
+Reply-To: muhasebe@fatura-destek.example
+To: kullanici@example.com
+Subject: Odenmemis faturaniz bulunmaktadir
+Authentication-Results: mx.example.com; spf=softfail; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="sinir"
+
+--sinir
+Content-Type: text/plain; charset="utf-8"
+
+Sayın müşterimiz, ödenmemiş faturanız ekte yer almaktadır. Hattınızın kapanmaması için hemen inceleyin.
+
+--sinir
+Content-Type: application/octet-stream; name="fatura.pdf.exe"
+Content-Disposition: attachment; filename="fatura.pdf.exe"
+
+Bu bir test ekidir, zararli icerik yoktur.
+--sinir--

@@ -1,0 +1,14 @@
+From: "e-Devlet Kapisi" <bildirim@edevlet-destek.top>
+Reply-To: destek@edevlet-yardim.example
+Return-Path: <bounce@mailer.example>
+To: kullanici@example.com
+Subject: ACIL: Hesabiniz 24 saat icinde askiya alinacak
+Authentication-Results: mx.example.com; spf=fail smtp.mailfrom=mailer.example; dkim=none; dmarc=fail
+Content-Type: text/html; charset="utf-8"
+
+<p>Sayın vatandaşımız,</p>
+<p>Hesabınızda olağandışı bir giriş tespit edildi. 24 saat içinde doğrulamazsanız
+hesabınız askıya alınacaktır.</p>
+<p>Lütfen TC kimlik numaranızı ve şifrenizi aşağıdaki bağlantıdan hemen doğrulayın:</p>
+<p><a href="http://edevlet-dogrulama.top/giris">https://www.turkiye.gov.tr/giris</a></p>
+<p>e-Devlet Kapısı</p>

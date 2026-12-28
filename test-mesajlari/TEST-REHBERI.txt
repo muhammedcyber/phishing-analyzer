@@ -1,0 +1,37 @@
+﻿TEST MESAJLARI
+Hepsi uydurmadır. Linkleri tarayıcıda AÇMAYIN, yalnızca uygulamaya yapıştırın.
+
+A) SMS TESTİ: 'E-posta veya mesaj' sekmesine yapıştırıp Analiz et'e basın
+
+--- Kargo | Beklenen: 85 / 100, Tehlikeli
+PTT: Paketiniz adres eksikliği nedeniyle depoda bekliyor. 24 saat içinde teslimat ücretini ödemezseniz iade edilecektir: http://ptt-kargo-teslimat.xyz/odeme
+
+--- Banka | Beklenen: 100 / 100, Tehlikeli
+Garanti BBVA: Hesabınızda şüpheli işlem tespit edildi. Hesabınız askıya alınmadan hemen şifrenizi doğrulayın: http://garanti-guvenlik-merkezi.top/giris
+
+--- Çekiliş | Beklenen: 100 / 100, Tehlikeli
+Tebrikler! Trendyol çekilişinde 5.000 TL hediye çeki kazandınız. Ödülünüzü almak için son gün bugün. Kart numaranızı girerek kargo ücretini ödeyin: https://bit.ly/trendy0l-hediye
+
+--- Normal mesaj | Beklenen: 0 / 100, Güvenli görünüyor
+Merhaba, yarınki toplantı saat 14.00'e alındı. Notları akşam paylaşırım, görüşürüz.
+
+B) LİNK TESTİ: 'Link' sekmesine yapıştırın
+
+http://garanti-bbva-guvenlik.xyz/hesap/dogrula
+    Beklenen: 70 / 100, Tehlikeli
+https://www.paypa1.com/signin
+    Beklenen: 70 / 100, Tehlikeli
+https://turkiye.gov.tr.giris-dogrula.com
+    Beklenen: 60 / 100, Tehlikeli
+https://ptt-kargo-teslimat.com/odeme
+    Beklenen: 45 / 100, Şüpheli
+https://www.garantibbva.com.tr/giris
+    Beklenen: 0 / 100, Güvenli görünüyor
+https://www.turkiye.gov.tr
+    Beklenen: 0 / 100, Güvenli görünüyor
+
+C) E-POSTA DOSYASI TESTİ: 'E-posta veya mesaj' sekmesinde .eml dosyasını yükleyin
+
+1-sahte-edevlet.eml  Beklenen: 100 / 100, Tehlikeli
+2-sahte-fatura.eml  Beklenen: 100 / 100, Tehlikeli
+3-gercek-eposta.eml  Beklenen: 0 / 100, Güvenli görünüyor

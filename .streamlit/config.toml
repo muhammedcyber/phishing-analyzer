@@ -1,0 +1,32 @@
+# Uygulama yalnızca bu bilgisayardan açılabilir (aynı ağdaki cihazlar erişemez)
+[server]
+address = "localhost"
+
+# Streamlit'e kullanım istatistiği gönderme
+[browser]
+gatherUsageStats = false
+
+# Geliştirici düğmelerini (Deploy vb.) gizle
+[client]
+toolbarMode = "viewer"
+
+# Görünüm. Yazı tipleri bilgisayardan gelir, internetten indirilmez.
+[theme]
+base = "light"
+font = "'Segoe UI', system-ui, sans-serif"
+headingFont = "'Segoe UI', system-ui, sans-serif"
+codeFont = "'Cascadia Mono', Consolas, monospace"
+baseRadius = "10px"
+headingFontSizes = ["2.2rem", "1.9rem", "1.2rem", "1rem", "0.9rem", "0.85rem"]
+headingFontWeights = [700, 700, 600, 600, 600, 600]
+metricValueFontWeight = 700
+paddingTop = "0"
+paddingBottom = "0"
+primaryColor = "#0B7476"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EDF4F4"
+textColor = "#16252A"
+borderColor = "#CFDCDC"
+redTextColor = "#B3261E"
+orangeTextColor = "#8A4B00"
+greenTextColor = "#17663F"
